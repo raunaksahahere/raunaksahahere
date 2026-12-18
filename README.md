@@ -1,61 +1,69 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:1E1B4B,100:22D3EE&height=170&section=header&text=RAUNAK%20SAHA&fontColor=F8FAFC&fontSize=52&fontAlignY=42&desc=AI%20%C2%B7%20DEVELOPER%20%C2%B7%20BUILDER&descSize=16&descAlignY=68" width="100%" alt="Raunak Saha" />
+  <img src="assets/banner.svg" width="100%" alt="Raunak — Developer" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/REPOS-51-22D3EE?style=for-the-badge&labelColor=0D1117" alt="repos" />
-  <img src="https://img.shields.io/github/followers/raunaksahahere?style=for-the-badge&label=FOLLOWERS&color=A78BFA&labelColor=0D1117" alt="followers" />
-  <img src="https://img.shields.io/badge/KOLKATA-INDIA-22D3EE?style=for-the-badge&labelColor=0D1117" alt="location" />
+  <img src="assets/stats.svg" alt="Stars 7 · Forks 2 · Followers 5" />
 </p>
 
-<h3 align="center">Who Am I?</h3>
+<p align="center"><b>Who Am I?</b></p>
+
+<table>
+<tr>
+<td width="38%" align="center" valign="middle">
+  <img src="assets/mascot.svg" width="300" alt="Bit, my robot sidekick" />
+</td>
+<td width="62%" valign="middle">
+<p align="justify">
+I am <b>Raunak</b>, a <b>B.Tech</b> student in <code>Artificial Intelligence &amp; Data Science</code> from Kolkata, India, building things that <b>probably shouldn't exist yet</b>. My journey is driven by <b>continuous learning</b>, hands-on experience, and a strong commitment to shipping <b>complete and working systems</b> that solve real-world problems.
+</p>
+<p align="justify">
+Over time, I have built across the whole stack, from a <b>programming language</b> written in plain English to <b>database tooling</b>, <b>collaborative developer tools</b> and offline-first mobile apps, with a strong passion for <code>Developer Tools</code> and <code>Applied AI</code>. Alongside that I work with <code>Rust</code>, <code>Go</code>, <code>Python</code>, <code>TypeScript</code> and <code>Kotlin</code>.
+</p>
+</td>
+</tr>
+</table>
+
+<p align="justify">
+At the moment, I'm a student, a <b>hackathon builder</b> and a writer, publishing stories on software engineering failures and what they teach, while exploring <b>database internals</b>, <b>real-time collaboration</b> and <b>on-device AI</b>. Most of what I know, I learned by building something and watching where it broke. I also edit videos for fun, and tea is better than coffee. This is the absolute decision. 🍵
+</p>
+
+<p align="center"><b>You can Click here</b></p>
 
 <p align="center">
-  I'm <b>Raunak</b>, a B.Tech student in <code>Artificial Intelligence &amp; Data Science</code> from Kolkata,<br />
-  and a developer who likes building things that probably shouldn't exist yet.<br /><br />
-  Most of what I know, I learned by building something and watching where it broke.<br />
-  I enjoy <code>developer tools</code>, <code>applied AI</code>, <code>databases</code> and <code>offline-first apps</code>,<br />
-  and I edit videos for fun. Also: tea is better than coffee. This is the absolute decision. 🍵
+  <a href="https://raunaksahahere.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-FFD400?style=flat-square&logo=safari&logoColor=000&labelColor=FFD400" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/raunak-saha-33aa46406/"><img src="https://img.shields.io/badge/LINKEDIN-FFD400?style=flat-square&logo=linkedin&logoColor=000&labelColor=FFD400" alt="LinkedIn" /></a>
+  <a href="mailto:raunaksaha22@gmail.com"><img src="https://img.shields.io/badge/GMAIL-FFD400?style=flat-square&logo=gmail&logoColor=000&labelColor=FFD400" alt="Gmail" /></a>
+  <a href="https://medium.com/@raunaksaha22"><img src="https://img.shields.io/badge/MEDIUM-FFD400?style=flat-square&logo=medium&logoColor=000&labelColor=FFD400" alt="Medium" /></a>
+  <a href="https://www.youtube.com/@raunaksahahere"><img src="https://img.shields.io/badge/YOUTUBE-FFD400?style=flat-square&logo=youtube&logoColor=000&labelColor=FFD400" alt="YouTube" /></a>
 </p>
 
-<p align="center"><b>You can click here</b></p>
-
-<p align="center">
-  <a href="https://raunaksahahere.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-22D3EE?style=for-the-badge&logo=safari&logoColor=0D1117" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/raunak-saha-33aa46406/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://medium.com/@raunaksaha22"><img src="https://img.shields.io/badge/MEDIUM-0D1117?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="https://www.youtube.com/@raunaksahahere"><img src="https://img.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="mailto:raunaksaha22@gmail.com"><img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-</p>
-
-> [!TIP]
-> Build, break, optimize, scale.
+> [!WARNING]
+> **Caution**
+> Code is never finished, it only gets better.
 >
-> What you see here is built with practice, curiosity, and a lot of debugging.
+> What you see here is built with practice, curiosity, and persistence.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/MY_CONTRIBUTIONS-A78BFA?style=for-the-badge&labelColor=0D1117" alt="My contributions" />
+  <img src="assets/contributions.svg" width="380" alt="My Contributions" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=raunaksahahere&bg_color=0D1117&color=22D3EE&line=A78BFA&point=F8FAFC&area=true&area_color=22D3EE&hide_border=true&radius=12&custom_title=My%20Contributions" width="100%" alt="Contribution graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=raunaksahahere&bg_color=0D1117&color=FFD400&line=FFD400&point=FFFFFF&area=true&area_color=FFD400&hide_border=false&radius=4&custom_title=My%20Contributions&title_color=FFFFFF" width="100%" alt="My Contributions graph" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/MY_FRESH_STACK-22D3EE?style=for-the-badge&labelColor=0D1117" alt="My stack" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,go,rust,kotlin,dart,react,nextjs,tailwind,nodejs,fastapi&theme=dark&perline=12" alt="languages and frameworks" /><br />
-  <img src="https://skillicons.dev/icons?i=postgres,supabase,sqlite,firebase,docker,githubactions,flutter,tauri,pytorch,numpy,pandas,git&theme=dark&perline=12" alt="data and tools" /><br />
-  <img src="https://skillicons.dev/icons?i=vscode,figma,vercel,github,linux,bash,unity,jupyter&theme=dark&perline=12" alt="more tools" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=raunaksahahere&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=A78BFA&text_color=C9D1D9&ring_color=22D3EE" height="160" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com?user=raunaksahahere&hide_border=true&background=0D1117&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE&sideLabels=A78BFA&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=8B949E" height="160" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,50:1E1B4B,100:0D1117&height=60&section=footer" width="100%" alt="" />
-</p>
+<table>
+<tr>
+<td width="46%" valign="top" align="center">
+  <img src="assets/stack.svg" width="300" alt="My Fresh Stack" /><br />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,go,rust,kotlin&theme=dark&perline=6" alt="languages" /><br />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,fastapi,flutter&theme=dark&perline=6" alt="frameworks" /><br />
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,sqlite,firebase,docker,githubactions&theme=dark&perline=6" alt="data and infra" /><br />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,linux&theme=dark&perline=6" alt="tools" />
+</td>
+<td width="54%" valign="top" align="center">
+  <a href="https://github.com/raunaksahahere/codemeet"><img src="https://github-readme-stats.vercel.app/api/pin/?username=raunaksahahere&repo=codemeet&bg_color=FFD400&title_color=000000&text_color=000000&icon_color=000000&border_color=FFD400&hide_border=true" alt="Pinned repo: codemeet" /></a>
+  <img src="https://streak-stats.demolab.com?user=raunaksahahere&background=000000&stroke=FFD400&ring=FFD400&fire=FFD400&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFD400&sideLabels=FFD400&dates=AAAAAA&border=FFD400" alt="GitHub streak" />
+</td>
+</tr>
+</table>
