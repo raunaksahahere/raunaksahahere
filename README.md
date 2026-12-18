@@ -49,7 +49,7 @@ At the moment, I'm a student, a <b>hackathon builder</b> and a writer, publishin
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=raunaksahahere&bg_color=0D1117&color=FFD400&line=FFD400&point=FFFFFF&area=true&area_color=FFD400&hide_border=false&radius=4&custom_title=My%20Contributions&title_color=FFFFFF" width="100%" alt="My Contributions graph" />
+  <img src="assets/activity.svg" width="100%" alt="My Contributions graph" />
 </p>
 
 <table>
