@@ -62,7 +62,7 @@ At the moment, I'm a student, a <b>hackathon builder</b> and a writer, publishin
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,linux&theme=dark&perline=6" alt="tools" />
 </td>
 <td width="54%" valign="top" align="center">
-  <a href="https://github.com/raunaksahahere/nutshell"><img src="https://github-readme-stats.vercel.app/api/pin/?username=raunaksahahere&repo=nutshell&bg_color=FFD400&title_color=000000&text_color=000000&icon_color=000000&border_color=FFD400&hide_border=true" alt="Pinned repo: nutshell" /></a>
+  <a href="https://github.com/raunaksahahere/nutshell"><img src="https://github-readme-stats.vercel.app/api/pin/?username=raunaksahahere&repo=nutshell&v=2&bg_color=FFD400&title_color=000000&text_color=000000&icon_color=000000&border_color=FFD400&hide_border=true" alt="Pinned repo: nutshell" /></a>
   <img src="https://streak-stats.demolab.com?user=raunaksahahere&background=000000&stroke=FFD400&ring=FFD400&fire=FFD400&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFD400&sideLabels=FFD400&dates=AAAAAA&border=FFD400" alt="GitHub streak" />
 </td>
 </tr>
