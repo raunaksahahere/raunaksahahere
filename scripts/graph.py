@@ -44,3 +44,31 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewB
 </svg>'''
 open("assets/activity.svg", "w").write(svg)
 print("days", len(days), "total", total)
+
+
+# ---- assets/stats.svg: live stars / forks / followers ----
+def api(path):
+    r = urllib.request.Request("https://api.github.com" + path,
+        headers={"Authorization": f"bearer {tok}", "User-Agent": "profile-graph"})
+    return json.load(urllib.request.urlopen(r))
+
+stars = forks = 0
+page = 1
+while True:
+    repos = api(f"/users/{USER}/repos?per_page=100&page={page}")
+    if not repos:
+        break
+    stars += sum(r["stargazers_count"] for r in repos if not r["fork"])
+    forks += sum(r["forks_count"] for r in repos if not r["fork"])
+    page += 1
+followers = api(f"/users/{USER}")["followers"]
+
+FONT = "Impact,'Arial Black',Haettenschweiler,'Franklin Gothic Heavy',sans-serif"
+parts, x = [], 0
+for label, val in (("STARS", stars), ("FORKS", forks), ("FOLLOWERS", followers)):
+    lw = len(label) * 11 + 46
+    parts.append(f'<rect x="{x}" y="0" width="{lw}" height="30" fill="#FFD400"/><text x="{x+lw/2}" y="21" font-family="{FONT}" font-size="16" fill="#000" text-anchor="middle" letter-spacing="2">{label}</text>'
+                 f'<rect x="{x+lw}" y="0" width="44" height="30" fill="#000" stroke="#FFD400" stroke-width="1"/><text x="{x+lw+22}" y="21" font-family="{FONT}" font-size="17" fill="#fff" text-anchor="middle">{val}</text>')
+    x += lw + 44 + 10
+open("assets/stats.svg", "w").write(f'<svg xmlns="http://www.w3.org/2000/svg" width="{x-10}" height="30" viewBox="0 0 {x-10} 30">{"".join(parts)}</svg>')
+print("stars", stars, "forks", forks, "followers", followers)
