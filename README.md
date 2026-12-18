@@ -69,7 +69,7 @@ At the moment, I'm a student, a <b>hackathon builder</b> and a writer, publishin
 </table>
 
 <p align="center">
-  <img src="koi/koi.gif" width="100%" alt="My koi, redrawn every night from my GitHub activity" />
+  <img src="assets/pond.svg" width="100%" alt="A pond with my koi, redrawn every night from my GitHub activity" />
 </p>
 
 <p align="center"><sub>

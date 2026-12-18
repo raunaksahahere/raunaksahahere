@@ -25,10 +25,12 @@ jobs:
           scale: 1
           output-dir: koi
           readme-path: README.md
+      - name: Compose the pond
+        run: python3 scripts/pond.py
       - name: Commit the koi if it changed
         shell: bash
         run: |
-          git add koi/koi.gif README.md
+          git add koi/koi.gif assets/pond.svg README.md
           if git diff --cached --quiet; then
             echo "The koi is unchanged; nothing to commit."
             exit 0
