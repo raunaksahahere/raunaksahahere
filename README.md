@@ -67,3 +67,14 @@ At the moment, I'm a student, a <b>hackathon builder</b> and a writer, publishin
 </td>
 </tr>
 </table>
+
+<p align="center">
+  <img src="koi/koi.gif" width="100%" alt="My koi, redrawn every night from my GitHub activity" />
+</p>
+
+<p align="center"><sub>
+
+<!-- koi-line:start -->
+<!-- koi-line:end -->
+
+</sub></p>
