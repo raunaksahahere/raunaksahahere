@@ -21,8 +21,6 @@ jobs:
       - uses: yalongwastaken/git-koi@v1
         with:
           body: gold
-          size: 768x256
-          scale: 1
           output-dir: koi
           readme-path: README.md
       - name: Compose the pond
